@@ -1,16 +1,15 @@
-## Hi there 👋
+## 안녕하세요 👋 
 
-<!--
-**umin-kang/umin-kang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🛠 Tech Stack
+- Java / Spring Boot
+- MySQL / JPA
+- React
 
-Here are some ideas to get you started:
+### 📚 Blog
+- 티스토리 링크
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📫 Contact
+- rkddbals0318@gmail.com
+```
+
+
